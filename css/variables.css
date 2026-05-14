@@ -1,0 +1,92 @@
+/* ============================================================
+   DESIGN TOKENS — IncluDO Chat API
+   ============================================================ */
+
+:root {
+
+  /* ── Brand ── */
+  --color-accent:        #25d366;   /* WhatsApp green */
+  --color-accent-dark:   #128c7e;
+  --color-accent-light:  #dcf8c6;   /* outgoing bubble */
+  --color-accent-muted:  #a7f3d0;
+
+  /* ── Neutrals ── */
+  --color-bg:            #f0f2f5;
+  --color-surface:       #ffffff;
+  --color-border:        #e5e7eb;
+  --color-border-light:  #f3f4f6;
+
+  /* ── Text ── */
+  --color-text-primary:  #111827;
+  --color-text-secondary:#6b7280;
+  --color-text-muted:    #9ca3af;
+  --color-text-inverse:  #ffffff;
+
+  /* ── Chat bubbles ── */
+  --color-bubble-out:    #dcf8c6;   /* sent by user */
+  --color-bubble-in:     #ffffff;   /* received from coach */
+  --color-bubble-shadow: rgba(0,0,0,.06);
+
+  /* ── Status ── */
+  --color-online:        #25d366;
+  --color-offline:       #9ca3af;
+
+  /* ── Hero / Dark ── */
+  --color-dark-900:      #064e3b;
+  --color-dark-800:      #065f46;
+  --color-dark-700:      #047857;
+
+  /* ── Code block ── */
+  --color-code-bg:       #064e3b;
+  --color-code-text:     #a7f3d0;
+  --color-code-kw:       #6ee7b7;
+  --color-code-str:      #fde68a;
+  --color-code-fn:       #67e8f9;
+  --color-code-cm:       #6b7280;
+  --color-code-num:      #fbbf24;
+
+  /* ── Typography ── */
+  --font-sans:  'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:  'JetBrains Mono', 'Fira Code', monospace;
+
+  --font-size-xs:   .68rem;
+  --font-size-sm:   .78rem;
+  --font-size-base: .92rem;
+  --font-size-md:   1rem;
+  --font-size-lg:   1.1rem;
+  --font-size-xl:   1.5rem;
+  --font-size-2xl:  1.9rem;
+  --font-size-hero: clamp(2rem, 5vw, 3.5rem);
+
+  /* ── Spacing ── */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ── Border radius ── */
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   12px;
+  --radius-xl:   14px;
+  --radius-2xl:  16px;
+  --radius-3xl:  20px;
+  --radius-full: 999px;
+
+  /* ── Shadows ── */
+  --shadow-sm:   0 1px 3px rgba(0,0,0,.08);
+  --shadow-md:   0 4px 12px rgba(0,0,0,.08);
+  --shadow-chat: 0 8px 30px rgba(0,0,0,.1);
+
+  /* ── Transitions ── */
+  --transition-fast: .15s ease;
+  --transition-base: .2s ease;
+}

@@ -1,0 +1,496 @@
+[
+  {
+    "coachId": 1,
+    "messages": [
+      {
+        "id": 1,
+        "from": "coach",
+        "text": "Ciao! Sono Marco, il tuo coach di ceramica. Sono qui per guidarti nel mondo dell'argilla. Come posso aiutarti?",
+        "timestamp": "2026-05-10T10:00:00Z"
+      },
+      {
+        "id": 2,
+        "from": "user",
+        "text": "Ciao Marco! Sono molto emozionata di iniziare. Vorrei imparare le basi della tornitura al tornio.",
+        "timestamp": "2026-05-10T10:03:00Z"
+      },
+      {
+        "id": 3,
+        "from": "coach",
+        "text": "Ottima scelta! La tornitura è la tecnica più soddisfacente. Ti consiglio di partire con l'argilla da 1kg e lavorarla almeno 10 minuti prima di montarla sul tornio. Hai già acquistato i materiali?",
+        "timestamp": "2026-05-10T10:06:00Z"
+      },
+      {
+        "id": 4,
+        "from": "user",
+        "text": "Non ancora. Cosa mi consiglia di comprare per iniziare?",
+        "timestamp": "2026-05-10T10:08:00Z"
+      },
+      {
+        "id": 5,
+        "from": "coach",
+        "text": "Per iniziare ti servono: argilla da terraglia bianca (2kg), stecche di legno, filo per tagliare e una spugna naturale. Puoi trovare tutto in un negozio di belle arti. Il tornio per ora non serve, usiamo quello in bottega!",
+        "timestamp": "2026-05-10T10:12:00Z"
+      },
+      {
+        "id": 6,
+        "from": "user",
+        "text": "Perfetto, grazie mille! Quando possiamo fissare la prima sessione?",
+        "timestamp": "2026-05-12T09:00:00Z"
+      },
+      {
+        "id": 7,
+        "from": "coach",
+        "text": "Sono libero giovedì prossimo dalle 15:00 alle 18:00. Ti va bene? La bottega è in Via Roma 12 a Faenza.",
+        "timestamp": "2026-05-12T09:15:00Z"
+      },
+      {
+        "id": 8,
+        "from": "user",
+        "text": "Giovedì alle 15 va benissimo! A presto Marco 🎨",
+        "timestamp": "2026-05-12T09:18:00Z"
+      }
+    ]
+  },
+  {
+    "coachId": 2,
+    "messages": [
+      {
+        "id": 1,
+        "from": "coach",
+        "text": "Benvenuta! Sono Sofia. La tessitura a mano è un'arte che richiede pazienza, ma i risultati sono straordinari. Da dove vuoi iniziare?",
+        "timestamp": "2026-05-08T14:00:00Z"
+      },
+      {
+        "id": 2,
+        "from": "user",
+        "text": "Ciao Sofia! Ho sempre amato i tessuti artigianali. Vorrei imparare a usare il telaio a mano.",
+        "timestamp": "2026-05-08T14:05:00Z"
+      },
+      {
+        "id": 3,
+        "from": "coach",
+        "text": "Bellissimo! Abbiamo telai verticali e orizzontali. Per i principianti consiglio il telaio a cornice, che è più maneggevole. Hai già qualche esperienza con ago e filo?",
+        "timestamp": "2026-05-08T14:10:00Z"
+      },
+      {
+        "id": 4,
+        "from": "user",
+        "text": "Solo cucito base, niente di avanzato.",
+        "timestamp": "2026-05-08T14:12:00Z"
+      },
+      {
+        "id": 5,
+        "from": "coach",
+        "text": "Perfetto, è più che sufficiente! Il cucito ti ha già abituata alla coordinazione dei movimenti. Nel primo modulo impareremo il montaggio del telaio e i punti fondamentali: piano e rilievo.",
+        "timestamp": "2026-05-08T14:16:00Z"
+      },
+      {
+        "id": 6,
+        "from": "user",
+        "text": "Non vedo l'ora! Posso scegliere i colori dei fili?",
+        "timestamp": "2026-05-09T10:00:00Z"
+      },
+      {
+        "id": 7,
+        "from": "coach",
+        "text": "Assolutamente sì! Anzi, il tuo primo progetto sarà un sottopentola in lana merino. Puoi scegliere fino a 3 colori. Ti mando io il link al fornitore che uso.",
+        "timestamp": "2026-05-09T10:20:00Z"
+      }
+    ]
+  },
+  {
+    "coachId": 3,
+    "messages": [
+      {
+        "id": 1,
+        "from": "coach",
+        "text": "Salve! Sono Luca. Il legno racconta storie che durano secoli. Cosa ti ha avvicinato alla falegnameria?",
+        "timestamp": "2026-05-07T09:00:00Z"
+      },
+      {
+        "id": 2,
+        "from": "user",
+        "text": "Ciao Luca! Voglio costruire una libreria per casa mia. Ho zero esperienza ma tanta voglia di imparare.",
+        "timestamp": "2026-05-07T09:10:00Z"
+      },
+      {
+        "id": 3,
+        "from": "coach",
+        "text": "Una libreria è un ottimo primo progetto! Prima però dobbiamo partire dagli strumenti di base: sega a mano, pialla, scalpello e carta vetrata. Senza la teoria degli incastri non si va lontano.",
+        "timestamp": "2026-05-07T09:15:00Z"
+      },
+      {
+        "id": 4,
+        "from": "user",
+        "text": "Capito. Quanto tempo ci vorrà per arrivare a costruire la libreria?",
+        "timestamp": "2026-05-07T09:20:00Z"
+      },
+      {
+        "id": 5,
+        "from": "coach",
+        "text": "Con 2 sessioni a settimana, in circa 2 mesi sarai in grado di costruirla in autonomia. Le prime 3 settimane sono dedicate alla sicurezza e agli strumenti. Non si tocca il legno prima!",
+        "timestamp": "2026-05-07T09:25:00Z"
+      },
+      {
+        "id": 6,
+        "from": "user",
+        "text": "Ci sta! La sicurezza viene prima di tutto. Quando iniziamo?",
+        "timestamp": "2026-05-11T08:00:00Z"
+      },
+      {
+        "id": 7,
+        "from": "coach",
+        "text": "Possiamo iniziare sabato mattina alle 9:00. La bottega è aperta tutto il giorno e ho già preparato i campioni di legno da farti toccare. Porta scarpe chiuse!",
+        "timestamp": "2026-05-11T08:30:00Z"
+      }
+    ]
+  },
+  {
+    "coachId": 4,
+    "messages": [
+      {
+        "id": 1,
+        "from": "coach",
+        "text": "Ciao! Sono Elena. I gioielli artigianali sono emozioni che si portano addosso. Cosa ti ha ispirata a iniziare?",
+        "timestamp": "2026-05-09T11:00:00Z"
+      },
+      {
+        "id": 2,
+        "from": "user",
+        "text": "Ho visto un tuo anello su Instagram e mi sono innamorata. Voglio imparare a crearne uno simile!",
+        "timestamp": "2026-05-09T11:10:00Z"
+      },
+      {
+        "id": 3,
+        "from": "coach",
+        "text": "Grazie mille! Quell'anello è in argento 925 con tecnica a cera persa. Per i principianti partiamo però dalla laminazione e dalla saldatura a stagno. Meno rischi e risultati comunque bellissimi.",
+        "timestamp": "2026-05-09T11:15:00Z"
+      },
+      {
+        "id": 4,
+        "from": "user",
+        "text": "Perfetto. Servono strumenti particolari?",
+        "timestamp": "2026-05-09T11:20:00Z"
+      },
+      {
+        "id": 5,
+        "from": "coach",
+        "text": "In laboratorio ho tutto il necessario: bindella di argento, cannello, punteruoli e lime. Tu porta solo gli occhiali protettivi e i capelli legati. Il materiale per il primo progetto è incluso nel prezzo del corso.",
+        "timestamp": "2026-05-09T11:25:00Z"
+      },
+      {
+        "id": 6,
+        "from": "user",
+        "text": "Ottimo! Ho già gli occhiali. Quale sarà il mio primo progetto?",
+        "timestamp": "2026-05-13T09:00:00Z"
+      },
+      {
+        "id": 7,
+        "from": "coach",
+        "text": "Un ciondolo a forma libera! Sceglierai tu la silhouette, la disegnerai sulla bindella e la ritaglierai con la sega da gioielliere. Già alla prima sessione porti a casa qualcosa di tuo ✨",
+        "timestamp": "2026-05-13T09:20:00Z"
+      },
+      {
+        "id": 8,
+        "from": "user",
+        "text": "Non potevo sperare di meglio! Grazie Elena, a presto!",
+        "timestamp": "2026-05-13T09:25:00Z"
+      }
+    ]
+  },
+  {
+    "coachId": 5,
+    "messages": [
+      {
+        "id": 1,
+        "from": "coach",
+        "text": "Buongiorno! Sono Antonio. La pelletteria napoletana è storia, passione e precisione. Cosa vuoi imparare a creare?",
+        "timestamp": "2026-05-06T09:00:00Z"
+      },
+      {
+        "id": 2,
+        "from": "user",
+        "text": "Ciao Antonio! Vorrei costruire un portafoglio bifold in pelle. Ho sempre voluto averne uno fatto con le mie mani.",
+        "timestamp": "2026-05-06T09:15:00Z"
+      },
+      {
+        "id": 3,
+        "from": "coach",
+        "text": "Il portafoglio bifold è il progetto perfetto per iniziare. Imparerai a: tagliare la pelle, assottigliare i bordi, cucire a sella e burnire i tagli. Circa 6 ore di lavoro totale.",
+        "timestamp": "2026-05-06T09:20:00Z"
+      },
+      {
+        "id": 4,
+        "from": "user",
+        "text": "Che tipo di pelle consigli per un principiante?",
+        "timestamp": "2026-05-06T09:25:00Z"
+      },
+      {
+        "id": 5,
+        "from": "coach",
+        "text": "Vegetable tanned da 1.2mm, colore naturale. È la più facile da lavorare e invecchia magnificamente. Il mio fornitore ha i campioni in bottega, puoi scegliere tu prima di iniziare.",
+        "timestamp": "2026-05-06T09:30:00Z"
+      },
+      {
+        "id": 6,
+        "from": "user",
+        "text": "Fantastico. Quanto costa il materiale?",
+        "timestamp": "2026-05-10T10:00:00Z"
+      },
+      {
+        "id": 7,
+        "from": "coach",
+        "text": "Per un portafoglio la pelle costa circa 8-12 euro. Fili, colla e finitura te li fornisco io inclusi nel costo della sessione. Nessuna sorpresa!",
+        "timestamp": "2026-05-10T10:10:00Z"
+      }
+    ]
+  },
+  {
+    "coachId": 6,
+    "messages": [
+      {
+        "id": 1,
+        "from": "coach",
+        "text": "Benvenuta nel mondo del vetro! Sono Chiara. Lavorare con il fuoco e il vetro fuso è un'esperienza unica. Sei pronta?",
+        "timestamp": "2026-05-11T15:00:00Z"
+      },
+      {
+        "id": 2,
+        "from": "user",
+        "text": "Ciao Chiara! Sono un po' intimorita dal fuoco, ma davvero curiosa. È pericoloso per chi non ha esperienza?",
+        "timestamp": "2026-05-11T15:10:00Z"
+      },
+      {
+        "id": 3,
+        "from": "coach",
+        "text": "Capisco la tua preoccupazione! Ma rassicurati: le prime sessioni si fanno sempre in coppia con me. Impari a usare le pinze, a muovere il vetro e a capire quando è pronto. Il rischio è minimo con le precauzioni giuste.",
+        "timestamp": "2026-05-11T15:15:00Z"
+      },
+      {
+        "id": 4,
+        "from": "user",
+        "text": "Che cosa creeremo nel primo corso?",
+        "timestamp": "2026-05-11T15:20:00Z"
+      },
+      {
+        "id": 5,
+        "from": "coach",
+        "text": "Un piccolo vaso soffiato a bocca! È il pezzo classico per iniziare. Imparerai a raccogliere il vetro fuso dalla fornace, a soffiarlo e a dargli forma con le barchette di legno. Circa 2 ore per un pezzo finito.",
+        "timestamp": "2026-05-11T15:25:00Z"
+      },
+      {
+        "id": 6,
+        "from": "user",
+        "text": "Wow, un vaso fatto da me! Quando possiamo iniziare?",
+        "timestamp": "2026-05-12T09:00:00Z"
+      },
+      {
+        "id": 7,
+        "from": "coach",
+        "text": "Martedì prossimo alle 14:00. La fornace si riscalda 2 ore prima, quindi ti chiedo di essere puntuale. Il vetro non aspetta 🔥",
+        "timestamp": "2026-05-12T09:30:00Z"
+      }
+    ]
+  },
+  {
+    "coachId": 7,
+    "messages": [
+      {
+        "id": 1,
+        "from": "coach",
+        "text": "Salve! Sono Roberto. Il ferro battuto è forza e delicatezza allo stesso tempo. Cosa ti ha portato alla mia bottega?",
+        "timestamp": "2026-05-05T10:00:00Z"
+      },
+      {
+        "id": 2,
+        "from": "user",
+        "text": "Ciao Roberto! Voglio imparare a forgiare un coltello da cucina. È un regalo per mio padre.",
+        "timestamp": "2026-05-05T10:15:00Z"
+      },
+      {
+        "id": 3,
+        "from": "coach",
+        "text": "Che idea regalo meravigliosa! Un coltello forgiato a mano è per sempre. Il progetto richiede 3 sessioni: forgiatura della lama, tempra e affilatura, montaggio del manico.",
+        "timestamp": "2026-05-05T10:20:00Z"
+      },
+      {
+        "id": 4,
+        "from": "user",
+        "text": "Tre sessioni mi vanno bene. Posso scegliere il legno del manico?",
+        "timestamp": "2026-05-05T10:25:00Z"
+      },
+      {
+        "id": 5,
+        "from": "coach",
+        "text": "Certamente! Ho in bottega noce, ciliegio e olivo. L'olivo è il più bello ma anche il più difficile da lavorare. Per un principiante consiglio il noce: stabile e con una venatura bellissima.",
+        "timestamp": "2026-05-05T10:30:00Z"
+      },
+      {
+        "id": 6,
+        "from": "user",
+        "text": "Scelgo il noce allora. Quando è disponibile la prima sessione?",
+        "timestamp": "2026-05-08T08:00:00Z"
+      },
+      {
+        "id": 7,
+        "from": "coach",
+        "text": "Venerdì mattina dalle 9 alle 12. Porta abiti che non temi di sporcare e scarpe antinfortunistiche. La prima sessione è quella più impegnativa: faremo fuoco e acciaio!",
+        "timestamp": "2026-05-08T08:20:00Z"
+      }
+    ]
+  },
+  {
+    "coachId": 8,
+    "messages": [
+      {
+        "id": 1,
+        "from": "coach",
+        "text": "Ciao! Sono Valentina. La rilegatura artigianale è meditazione e precisione. Cosa ti ha avvicinato a quest'arte?",
+        "timestamp": "2026-05-09T16:00:00Z"
+      },
+      {
+        "id": 2,
+        "from": "user",
+        "text": "Ciao Valentina! Ho un vecchio diario di mia nonna con la copertina rovinata. Vorrei imparare a restaurarlo io stessa.",
+        "timestamp": "2026-05-09T16:10:00Z"
+      },
+      {
+        "id": 3,
+        "from": "coach",
+        "text": "Che storia bellissima! Portami una fotografia del diario così posso valutare il tipo di restauro necessario. In genere per le copertine scollate si usa colla di farina di grano e carta giapponese.",
+        "timestamp": "2026-05-09T16:15:00Z"
+      },
+      {
+        "id": 4,
+        "from": "user",
+        "text": "Ecco la foto! [immagine allegata] La copertina si è staccata dal blocco di pagine.",
+        "timestamp": "2026-05-09T16:20:00Z"
+      },
+      {
+        "id": 5,
+        "from": "coach",
+        "text": "Ho visto la foto! È un'opera di restauro fattibile. Il blocco di pagine è integro, quindi dobbiamo solo riattaccare la copertina e consolidare il dorso. Serve circa 1 sessione da 3 ore.",
+        "timestamp": "2026-05-09T16:35:00Z"
+      },
+      {
+        "id": 6,
+        "from": "user",
+        "text": "Meno di quanto pensassi! Quando sei disponibile?",
+        "timestamp": "2026-05-13T10:00:00Z"
+      },
+      {
+        "id": 7,
+        "from": "coach",
+        "text": "Mercoledì pomeriggio dalle 14 alle 17. Porta il diario con molta cura, avvolto in carta acida-free. Qui in laboratorio ho tutto il necessario per il restauro 📚",
+        "timestamp": "2026-05-13T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "coachId": 9,
+    "messages": [
+      {
+        "id": 1,
+        "from": "coach",
+        "text": "Buongiorno! Sono Davide. Una scarpa fatta a mano è la cosa più intima che un artigiano possa creare. Come posso aiutarti?",
+        "timestamp": "2026-05-08T09:00:00Z"
+      },
+      {
+        "id": 2,
+        "from": "user",
+        "text": "Ciao Davide! Ho sempre avuto problemi a trovare scarpe della misura giusta. Sognerei un paio fatto su misura per me.",
+        "timestamp": "2026-05-08T09:10:00Z"
+      },
+      {
+        "id": 3,
+        "from": "coach",
+        "text": "Capisco perfettamente — è esattamente il motivo per cui esiste il mestiere del calzolaio! La prima cosa che faremo è rilevare 14 misure del tuo piede per costruire la forma personalizzata.",
+        "timestamp": "2026-05-08T09:15:00Z"
+      },
+      {
+        "id": 4,
+        "from": "user",
+        "text": "Wow, 14 misure! Non sapevo fosse così preciso. Quanto tempo ci vuole per avere le scarpe pronte?",
+        "timestamp": "2026-05-08T09:20:00Z"
+      },
+      {
+        "id": 5,
+        "from": "coach",
+        "text": "Per imparare a costruirle tu stesso: 5 sessioni da 3 ore ciascuna, nell'arco di 3 settimane. Alla fine avrai le tue scarpe e anche le competenze per rifarlo. Non è solo un paio di scarpe, è un corso completo.",
+        "timestamp": "2026-05-08T09:25:00Z"
+      },
+      {
+        "id": 6,
+        "from": "user",
+        "text": "È fantastico! Posso scegliere anche il modello e il colore della pelle?",
+        "timestamp": "2026-05-10T08:00:00Z"
+      },
+      {
+        "id": 7,
+        "from": "coach",
+        "text": "Sì, completamente! Ho un catalogo di oltre 40 pelli tra cui scegliere, più modelli classici e moderni. Ti consiglio un derby o un oxford per il primo paio: sono i più semplici da costruire.",
+        "timestamp": "2026-05-10T08:30:00Z"
+      },
+      {
+        "id": 8,
+        "from": "user",
+        "text": "Scelgo un derby in cuoio marrone chiaro. Quando possiamo fissare la prima sessione? 👞",
+        "timestamp": "2026-05-10T08:40:00Z"
+      }
+    ]
+  },
+  {
+    "coachId": 10,
+    "messages": [
+      {
+        "id": 1,
+        "from": "coach",
+        "text": "Ciao! Sono Giulia. Creare una candela artigianale è come comporre una poesia olfattiva. Cosa ti ha spinto a voler imparare?",
+        "timestamp": "2026-05-12T14:00:00Z"
+      },
+      {
+        "id": 2,
+        "from": "user",
+        "text": "Ciao Giulia! Vorrei creare delle candele personalizzate come regalo di nozze per le mie amiche. Cerco qualcosa di unico.",
+        "timestamp": "2026-05-12T14:10:00Z"
+      },
+      {
+        "id": 3,
+        "from": "coach",
+        "text": "Che idea romantica! Le candele personalizzate sono il regalo perfetto. Possiamo creare blend di profumo su misura, scegliere il contenitore e stampare etichette personalizzate. Un vero prodotto artigianale.",
+        "timestamp": "2026-05-12T14:15:00Z"
+      },
+      {
+        "id": 4,
+        "from": "user",
+        "text": "Quante candele si fanno in una sessione? Devo fare circa 20 pezzi.",
+        "timestamp": "2026-05-12T14:20:00Z"
+      },
+      {
+        "id": 5,
+        "from": "coach",
+        "text": "In 3 ore si riescono a fare comodamente 20-25 candele da 200ml. Ti insegno anche il calcolo della fragranza: la proporzione ideale è 8-10% di olio essenziale sulla cera.",
+        "timestamp": "2026-05-12T14:25:00Z"
+      },
+      {
+        "id": 6,
+        "from": "user",
+        "text": "Perfetto! Come scelgo il profumo giusto?",
+        "timestamp": "2026-05-13T11:00:00Z"
+      },
+      {
+        "id": 7,
+        "from": "coach",
+        "text": "Venendo in laboratorio puoi annusare oltre 30 oli essenziali e creare il tuo blend unico. Il mio preferito per i matrimoni è rosa + legno di sandalo + ylang ylang. Romantico e sofisticato 🕯️",
+        "timestamp": "2026-05-13T11:20:00Z"
+      },
+      {
+        "id": 8,
+        "from": "user",
+        "text": "Adoro quella combinazione! Prenoto subito la sessione.",
+        "timestamp": "2026-05-13T11:25:00Z"
+      }
+    ]
+  }
+]

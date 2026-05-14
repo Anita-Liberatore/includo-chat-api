@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Marco Ferretti",
+    "craft": "Ceramics",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80",
+    "bio": "Ceramista con 15 anni di esperienza, specializzato in stoviglie fatte a mano e sculture decorative ispirate alla tradizione faentina.",
+    "location": "Faenza, RA",
+    "rating": 4.9,
+    "students": 34,
+    "online": true,
+    "lastSeen": "2026-05-14T09:15:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Sofia Ricci",
+    "craft": "Textile & Weaving",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
+    "bio": "Tessitrice artigianale con telaio a mano. Crea stoffe naturali con filati di lana, lino e seta. Docente di tessitura tradizionale.",
+    "location": "Biella, BI",
+    "rating": 4.8,
+    "students": 21,
+    "online": true,
+    "lastSeen": "2026-05-14T08:50:00Z"
+  },
+  {
+    "id": 3,
+    "name": "Luca Bianchi",
+    "craft": "Woodworking",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80",
+    "bio": "Falegname e intagliatore, lavora il legno massello da 20 anni. Specializzato in mobili su misura e sculture botaniche.",
+    "location": "Trento, TN",
+    "rating": 4.7,
+    "students": 18,
+    "online": false,
+    "lastSeen": "2026-05-13T18:30:00Z"
+  },
+  {
+    "id": 4,
+    "name": "Elena Marino",
+    "craft": "Jewelry",
+    "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80",
+    "bio": "Orafa con formazione all'Istituto d'Arte di Vicenza. Crea gioielli in argento e oro con pietre semi-preziose lavorate a freddo.",
+    "location": "Vicenza, VI",
+    "rating": 4.9,
+    "students": 42,
+    "online": true,
+    "lastSeen": "2026-05-14T10:05:00Z"
+  },
+  {
+    "id": 5,
+    "name": "Antonio Esposito",
+    "craft": "Leather Goods",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80",
+    "bio": "Pellettiere napoletano, terza generazione. Borse, cinture e portafogli costruiti a mano con pelle vegetale conciata.",
+    "location": "Napoli, NA",
+    "rating": 4.8,
+    "students": 27,
+    "online": false,
+    "lastSeen": "2026-05-14T07:20:00Z"
+  },
+  {
+    "id": 6,
+    "name": "Chiara Lombardi",
+    "craft": "Glassblowing",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&q=80",
+    "bio": "Soffia il vetro a Murano da 12 anni. Crea vasi, bicchieri e installazioni decorative con le tecniche della tradizione veneziana.",
+    "location": "Murano, VE",
+    "rating": 5.0,
+    "students": 15,
+    "online": true,
+    "lastSeen": "2026-05-14T09:45:00Z"
+  },
+  {
+    "id": 7,
+    "name": "Roberto De Luca",
+    "craft": "Blacksmithing",
+    "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&q=80",
+    "bio": "Fabbro artista con bottega nel centro storico di Perugia. Forgia cancelli, cornici e oggetti decorativi in ferro battuto.",
+    "location": "Perugia, PG",
+    "rating": 4.6,
+    "students": 12,
+    "online": false,
+    "lastSeen": "2026-05-13T16:00:00Z"
+  },
+  {
+    "id": 8,
+    "name": "Valentina Costa",
+    "craft": "Bookbinding",
+    "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200&q=80",
+    "bio": "Legatrice di libri e restauratrice di volumi antichi. Insegna tecniche di rilegatura artigianale e marmorizzazione della carta.",
+    "location": "Bologna, BO",
+    "rating": 4.7,
+    "students": 19,
+    "online": true,
+    "lastSeen": "2026-05-14T08:10:00Z"
+  },
+  {
+    "id": 9,
+    "name": "Davide Conti",
+    "craft": "Shoemaking",
+    "avatar": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=200&q=80",
+    "bio": "Calzolaio su misura con atelier a Firenze. Costruisce scarpe su forma personale con pelli pregiate dalla concia toscana.",
+    "location": "Firenze, FI",
+    "rating": 4.9,
+    "students": 30,
+    "online": false,
+    "lastSeen": "2026-05-14T06:55:00Z"
+  },
+  {
+    "id": 10,
+    "name": "Giulia Moretti",
+    "craft": "Candle Making",
+    "avatar": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=200&q=80",
+    "bio": "Creatrice di candele artigianali in cera di soia e d'api. Studia la profumeria naturale con oli essenziali biologici italiani.",
+    "location": "Torino, TO",
+    "rating": 4.8,
+    "students": 38,
+    "online": true,
+    "lastSeen": "2026-05-14T09:30:00Z"
+  }
+]
